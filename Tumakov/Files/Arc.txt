@@ -1,0 +1,3 @@
+intel arc a780
+intel arc b770
+intel arc a330
